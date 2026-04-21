@@ -1,0 +1,65 @@
+{
+  "file": "uhfreadersdk-release.aar",
+  "analyzed_at": "20260417_155755",
+  "obfuscation_score": 47,
+  "total_classes": 51,
+  "obfuscated_count": 24,
+  "readable_count": 27,
+  "vulnerability_hits": 3,
+  "exposed_internals": 9,
+  "vulnerabilities": [
+    {
+      "file": "com\\example\\uhfreadersdk\\api\\FrequencyRegionSettings.class",
+      "pattern": "Frequency Region",
+      "severity": "\ud83d\udfe0 MEDIUM"
+    },
+    {
+      "file": "com\\example\\uhfreadersdk\\domain\\models\\FrequencyRegionSettings$Companion.class",
+      "pattern": "Frequency Region",
+      "severity": "\ud83d\udfe0 MEDIUM"
+    },
+    {
+      "file": "com\\example\\uhfreadersdk\\domain\\models\\FrequencyRegionSettings.class",
+      "pattern": "Frequency Region",
+      "severity": "\ud83d\udfe0 MEDIUM"
+    }
+  ],
+  "exposed_classes": [
+    {
+      "class": "com\\example\\uhfreadersdk\\api\\E7umfLibrary.class",
+      "keyword": "E7umfLibrary"
+    },
+    {
+      "class": "com\\example\\uhfreadersdk\\api\\FrequencyRegionSettings.class",
+      "keyword": "FrequencyRegion"
+    },
+    {
+      "class": "com\\example\\uhfreadersdk\\api\\UHFReaderManager$Companion.class",
+      "keyword": "UHFReaderManager"
+    },
+    {
+      "class": "com\\example\\uhfreadersdk\\api\\UHFReaderManager$PendingFeature.class",
+      "keyword": "UHFReaderManager"
+    },
+    {
+      "class": "com\\example\\uhfreadersdk\\api\\UHFReaderManager$usbPermissionReceiver$1.class",
+      "keyword": "UHFReaderManager"
+    },
+    {
+      "class": "com\\example\\uhfreadersdk\\api\\UHFReaderManager$WhenMappings.class",
+      "keyword": "UHFReaderManager"
+    },
+    {
+      "class": "com\\example\\uhfreadersdk\\api\\UHFReaderManager.class",
+      "keyword": "UHFReaderManager"
+    },
+    {
+      "class": "com\\example\\uhfreadersdk\\domain\\models\\FrequencyRegionSettings$Companion.class",
+      "keyword": "FrequencyRegion"
+    },
+    {
+      "class": "com\\example\\uhfreadersdk\\domain\\models\\FrequencyRegionSettings.class",
+      "keyword": "FrequencyRegion"
+    }
+  ]
+}

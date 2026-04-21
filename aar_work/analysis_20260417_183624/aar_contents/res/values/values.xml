@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sdk_error">#C0152F</color>
+    <color name="sdk_primary">#218085</color>
+    <string name="sdk_name">UHF Reader SDK</string>
+</resources>

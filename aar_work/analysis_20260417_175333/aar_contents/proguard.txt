@@ -1,0 +1,22 @@
+# ── SDK CONSUMER RULES ──────────────────────────────────────────────────────
+
+# Keep public entry points (prevent consumer from obfuscating them again)
+-keep public class com.example.uhfreadersdk.api.** {
+    public protected <methods>;
+    public protected <fields>;
+}
+
+# Keep models needed for interaction
+-keep class com.example.uhfreadersdk.domain.models.** {
+    public <methods>;
+    public <fields>;
+}
+
+# Strip all Log calls in the library to hide execution flow
+-assumenosideeffects class android.util.Log {
+    public static *** d(...);
+    public static *** v(...);
+    public static *** i(...);
+    public static *** w(...);
+    public static *** e(...);
+}
